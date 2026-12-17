@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Study Sphere v1 · Your personal study space</title>
+<meta name="description" content="Study Sphere is a personal study planner with flexible phases, progress tracking, a focus timer, and achievement certificates.">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#dashboard"><span class="brand-mark">S<span>✦</span></span><div>Study Sphere <span class="brand-version">v1</span><small>YOUR PERSONAL STUDY SPACE</small></div></a>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="#dashboard" data-view="dashboard"><span>◈</span> Dashboard</a>
+    <a href="#phases" data-view="phases"><span>◫</span> Phase manager</a>
+    <a href="#schedule" data-view="schedule"><span>◷</span> Daily schedule</a>
+    <a href="#subjects" data-view="subjects"><span>✧</span> Your subjects</a>
+    <a href="#syllabus" data-view="syllabus"><span>▤</span> Syllabus</a>
+    <a href="#targets" data-view="targets"><span>◎</span> Targets</a>
+    <a href="#calendar" data-view="calendar"><span>▦</span> Study calendar</a>
+    <a href="#history" data-view="history"><span>▧</span> Study journal</a>
+    <a href="#achievements" data-view="achievements"><span>✦</span> Achievements</a>
+    <a href="#reports" data-view="reports"><span>▥</span> Reports & analytics</a>
+    <div class="nav-label">PREFERENCES</div>
+    <a href="#settings" data-view="settings"><span>⚙</span> Settings & backup</a>
+  </nav>
+  <div class="side-bottom"><div class="mini-card"><span class="eyebrow" id="sidePhase">PHASE 01</span><b id="sideGoal">Placement ready</b><small id="sideDates">Dec 18 – Jan 10, 2027</small><div class="track"><i id="phaseProgress"></i></div><small id="phaseDays"></small></div><div class="local"><span class="dot"></span> Offline workspace</div></div>
+</aside>
+<div id="overlay"></div>
+<main class="main">
+<header class="topbar"><div class="top-left"><button class="icon-button mobile-menu" id="menu" aria-label="Open navigation">☰</button><div><div class="eyebrow" id="pageName">DASHBOARD</div><div class="top-date" id="todayLabel"></div></div></div><div class="top-actions"><span class="status" id="saveStatus" role="status"><span class="dot"></span> Saved locally</span><button class="icon-button" id="theme" aria-label="Switch color theme" title="Switch theme">☀</button><div class="avatar" aria-label="Personal workspace">ME</div></div></header>
+<section class="countdown-panel" aria-label="Countdown to target"><div class="count-info"><div class="eyebrow"><span class="pulse"></span> <span id="countLabel">PHASE 1 DEADLINE</span></div><h2>Make every day count.</h2><p id="countDate">10 January 2027 · 11:59:59 PM IST</p></div><div class="count-tiles" id="countdown" aria-live="off"><div><strong id="cdDays">00</strong><small>DAYS</small></div><span>:</span><div><strong id="cdHours">00</strong><small>HOURS</small></div><span>:</span><div><strong id="cdMinutes">00</strong><small>MINUTES</small></div><span>:</span><div><strong id="cdSeconds">00</strong><small>SECONDS</small></div></div></section>
+<div id="activeFocus"></div><div id="view" tabindex="-1"></div>
+<footer>Study Sphere v1 · Your long-term planner <span>Made for your goals. Your data stays on this device.</span></footer>
+</main>
+</div>
+<div id="certificatePrint" aria-hidden="true"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><form id="modalForm"><div class="dialog-head"><h2 id="modalTitle"></h2><button type="button" class="icon-button" data-close aria-label="Close">×</button></div><div id="modalBody"></div><div class="dialog-actions"><button type="button" class="secondary" data-close>Cancel</button><button type="submit" class="primary" id="modalSubmit">Save</button></div></form></dialog>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+<script>/* No external services or dependencies. */</script>
+</body></html>

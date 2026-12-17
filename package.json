@@ -1,0 +1,11 @@
+{
+  "name": "study-sphere-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Study Sphere: a personal study planner with flexible phases, subjects, syllabus and achievements.",
+  "scripts": {
+    "test": "node --check app.js && node tests/logic.cjs",
+    "test:art": "node tests/certificate-art.cjs",
+    "test:browser": "node tests/smoke.cjs"
+  }
+}

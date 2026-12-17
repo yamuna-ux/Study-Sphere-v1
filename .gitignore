@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+playwright-report/
+test-results/
+Study-Sphere-backup-*.json
+StudySphere-backup-*.json
+Study-Sphere-report.csv
+StudySphere-report.csv
+Study-Sphere-Certificate-*.png
